@@ -1,0 +1,7 @@
+# Ignore large data files
+*.csv
+*.json
+*.xlsx
+# Ignore python cache
+__pycache__/
+.ipynb_checkpoints/
